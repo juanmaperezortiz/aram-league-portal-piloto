@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src data:; base-uri 'none'; form-action 'none'">
+  <title>ARAM League II · Kill Team Sevilla</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./portal.css">
+  <script type="module" src="./portal.js"></script>
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <header class="masthead">
+    <div class="shell masthead-inner">
+      <a class="brand" href="#resumen"><span class="mark" aria-hidden="true">⚔</span><span><span class="label">Kill Team Sevilla</span><strong>ARAM League II</strong></span></a>
+      <div class="freshness"><span id="updated"></span><button type="button" id="reload">Recargar datos</button></div>
+    </div>
+    <nav class="shell tabs" aria-label="Portal de la liga">
+      <a href="#resumen">Resumen</a><a href="#clasificacion">Clasificación</a><a href="#jornadas">Jornadas</a>
+      <a href="#participantes">Participantes</a><a href="#eliminatorias">Eliminatorias</a>
+    </nav>
+  </header>
+  <main class="shell" id="contenido" tabindex="-1">
+    <p id="status" role="status">Cargando la instantánea pública…</p>
+    <div id="view"></div>
+    <noscript>Activa JavaScript para consultar la instantánea pública.</noscript>
+  </main>
+  <footer class="shell">ARAM League II · Kill Team Sevilla <span id="version"></span></footer>
+</body>
+</html>
